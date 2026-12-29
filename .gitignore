@@ -25,3 +25,13 @@ calc_moadel/obj/
 adv_calc/bin/
 adv_calc/obj/
 .idea/
+
+# .NET build outputs and IDE state
+[Bb]in/
+[Oo]bj/
+.vs/
+.idea/
+*.user
+*.suo
+TestResults/
+.DS_Store
